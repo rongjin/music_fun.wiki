@@ -13,4 +13,4 @@ Links:
 
 1. High-level APIs in tensorflow ([here](http://terrytangyuan.github.io/2016/06/09/scikit-flow-v09/)) 
 2. TFLearn [wrapper](http://tflearn.org)
-
+3. [Implementation](https://github.com/karpathy/char-rnn) of multi-layer RNN
