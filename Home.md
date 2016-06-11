@@ -12,5 +12,5 @@ Papers:
 Links:
 
 1. High-level APIs in tensorflow ([here](http://terrytangyuan.github.io/2016/06/09/scikit-flow-v09/)) 
-2. TFLearn ([wrapper](http://tflearn.org))
+2. TFLearn [wrapper](http://tflearn.org)
 
