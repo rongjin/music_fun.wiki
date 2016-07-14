@@ -14,3 +14,8 @@ Links:
 1. High-level APIs in tensorflow ([here](http://terrytangyuan.github.io/2016/06/09/scikit-flow-v09/)) 
 2. TFLearn [wrapper](http://tflearn.org)
 3. [Implementation](https://github.com/karpathy/char-rnn) of multi-layer RNN
+
+Readings:
+
+1. Understanding LSTM ([link](http://colah.github.io/posts/2015-08-Understanding-LSTMs/))
+2. Introduction to RNN in tensor flow ([link](https://danijar.com/introduction-to-recurrent-networks-in-tensorflow/))
