@@ -19,3 +19,4 @@ Readings:
 
 1. Understanding LSTM ([link](http://colah.github.io/posts/2015-08-Understanding-LSTMs/))
 2. Introduction to RNN in tensor flow ([link](https://danijar.com/introduction-to-recurrent-networks-in-tensorflow/))
+3. Usage of Caffe ([link](http://vision.stanford.edu/teaching/cs231n/slides/caffe_tutorial.pdf))
